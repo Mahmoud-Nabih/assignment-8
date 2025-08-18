@@ -1,0 +1,35 @@
+@media screen and (max-width: 530px) {
+}
+
+
+@media (min-width: 530px) {
+    .sm100{width: 100%;}
+    .sm50{width: 50%;}
+    .sm33{width: 33.333%;}
+    .sm25{width: 25%;}
+    .sm20{width: 20%;}
+}
+@media (min-width: 768px) {
+    .md100{width: 100%;}
+    .md50{width: 50%;}
+    .md33{width: 33.333%;}
+    .md25{width: 25%;}
+    .md20{width: 20%;}
+
+
+}
+@media (min-width: 992px) {
+    .lg100{width: 100%;}
+    .lg50{width: 50%;}
+    .lg33{width: 33.333%;}
+    .lg25{width: 25%;}
+    .lg20{width: 20%;}
+}
+@media (min-width: 1200px) {
+    .xlg100{width: 100%;}
+    .xlg50{width: 50%;}
+    .xlg33{width: 33.333%;}
+    .xlg25{width: 25%;}
+    .xlg20{width: 20%;}
+}
+
