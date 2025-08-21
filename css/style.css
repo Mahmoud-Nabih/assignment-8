@@ -10,23 +10,26 @@ body{
 html{scroll-behavior: smooth;}
 
 #sec1{
-    background-image: url(../images/light-falling-great-ideas-text-chalkboard.jpg);
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.8)),url(../images/light-falling-great-ideas-text-chalkboard.jpg);
     background-size: cover;
     background-position: center center;
-    height: 100vh;
+    min-height: 100vh;
     text-align: center;
-    position: relative;
+
 }
-#sec1 .content{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-}
+
 h1 {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, 'Arial Narrow', Arial, sans-serif;
     font-size: 80px;
     padding-block: 55px;
+    color: white;
+}
+.text-greadiant{
+    background: linear-gradient(90deg,rgb(92, 92, 255)  , rgb(17, 255, 17));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; /* للمتصفحات الحديثة */
+
 }
 p{
     padding-inline: 10px;
@@ -35,17 +38,22 @@ p{
     
 }
 button{
-    border-radius: 5%;
-    padding-block: 30px;
-    padding-inline:90px;
+
     border: rgb(21, 0, 157) 2px solid;
     background-color: rgb(92, 92, 255);
-    color: white;
     cursor: pointer;
     margin-bottom: 30px;
+    transition: .5s;
+}
+button span{
+    color: rgb(17, 255, 17);
 }
 
 button:hover {
     background-color: rgb(17, 255, 17);
     border: rgb(16, 155, 0) 2px solid;
+    color: black;
+}
+button:hover span {
+    color:rgb(92, 92, 255) ;
 }
